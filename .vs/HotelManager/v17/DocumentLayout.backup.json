@@ -1,0 +1,1105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\roomspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\roomspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|c:\\codethue\\java\\hotelmanager (1)\\hotelmanager (1)\\hotelmanager\\hotelmanager\\view\\usercontrols\\billingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\billingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\addroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\addroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\staffpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\staffpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\standardtextbox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\standardtextbox.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\vnpaycallbackwindow_v1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\vnpaycallbackwindow_v1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\vnpaycallbackwindow_v1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\vnpaycallbackwindow_v1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\services\\vnpay\\vnpaycallbackserver_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\services\\vnpay\\vnpaycallbackserver_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\services\\vnpay\\vnpayconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\services\\vnpay\\vnpayconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\services\\vnpay\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\services\\vnpay\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\bookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\bookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\bookingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\bookingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\billingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\billingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\staffpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\staffpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\addroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\addroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\editroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\editroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\roomspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\roomspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\bookroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\bookroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\servicespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\servicespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\roomdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\roomdetaildialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\servicespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\servicespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\guestinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\guestinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\editroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\editroomdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\roomdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\roomdetaildialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\bookroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\bookroomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\migrations\\202505060425558_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\migrations\\202505060425558_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\data\\hoteldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\data\\hoteldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\hotelsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\hotelsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\models\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\models\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\standardtextbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\standardtextbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\view\\usercontrols\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\view\\usercontrols\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\images\\avatar.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\images\\avatar.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\images\\logo1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\images\\logo1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\hotelmanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74AC6ABD-2768-4E8D-8389-1B9324AA0394}|HotelManager\\HotelManager.csproj|solutionrelative:hotelmanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\Configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\202505060147366_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VnpayCallbackWindow_v1.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T08:20:34.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\App.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.xaml.cs",
+              "RelativeToolTip": "HotelManager\\App.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAjwFcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:31:59.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StandardTextBox.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StandardTextBox.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\StandardTextBox.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StandardTextBox.xaml.cs*",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\StandardTextBox.xaml.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:03:19.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StaffPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StaffPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\StaffPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StaffPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\StaffPage.xaml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAI4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T10:08:26.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddRoomDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\AddRoomDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\AddRoomDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\AddRoomDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\AddRoomDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T06:43:40.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BillingPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BillingPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BillingPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BillingPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BillingPage.xaml.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAADgv8YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T05:01:36.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VnpayCallbackServer_v1.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayCallbackServer_v1.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Services\\Vnpay\\VnpayCallbackServer_v1.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayCallbackServer_v1.cs",
+              "RelativeToolTip": "HotelManager\\Services\\Vnpay\\VnpayCallbackServer_v1.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwFQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T08:27:44.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomsPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomsPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\RoomsPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomsPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\RoomsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:30:42.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VnpayCallbackWindow_v1.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\VnpayCallbackWindow_v1.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wHkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T08:25:02.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditRoomDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\EditRoomDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\EditRoomDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\EditRoomDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\EditRoomDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-06T06:45:47.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\ReportsPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ReportsPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:31:47.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\Room.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Room.cs",
+              "RelativeToolTip": "HotelManager\\Models\\Room.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:22:25.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\App.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.xaml",
+              "RelativeToolTip": "HotelManager\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T03:35:26.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.config",
+              "RelativeDocumentMoniker": "HotelManager\\App.config",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\App.config",
+              "RelativeToolTip": "HotelManager\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-25T04:29:25.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VnpayConfig.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayConfig.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Services\\Vnpay\\VnpayConfig.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayConfig.cs",
+              "RelativeToolTip": "HotelManager\\Services\\Vnpay\\VnpayConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T06:38:51.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VnpayService.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayService.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Services\\Vnpay\\VnpayService.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\Vnpay\\VnpayService.cs",
+              "RelativeToolTip": "HotelManager\\Services\\Vnpay\\VnpayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T06:39:16.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BillingPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BillingPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BillingPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BillingPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BillingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:31:38.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddRoomDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\AddRoomDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\AddRoomDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\AddRoomDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\AddRoomDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-06T06:43:07.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingsPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookingsPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BookingsPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookingsPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BookingsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:31:00.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookingsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BookingsPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookingsPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BookingsPage.xaml.cs",
+              "ViewState": "AgIAAGUDAAAAAAAAAAA9wIcDAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:45:51.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwCgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:33:40.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GuestDetailDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestDetailDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestDetailDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestDetailDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestDetailDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-08T03:41:15.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StaffPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StaffPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\StaffPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StaffPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\StaffPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:32:00.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GuestInputDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestInputDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestInputDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestInputDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestInputDialog.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:08:43.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "HotelManager\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAtwB0AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:16:02.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\ReportsPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAjwIMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:55:13.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\Booking.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Booking.cs",
+              "RelativeToolTip": "HotelManager\\Models\\Booking.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:23:19.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\User.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\User.cs",
+              "RelativeToolTip": "HotelManager\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:21:56.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "SettingsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\SettingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\SettingsPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\SettingsPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\SettingsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T10:24:08.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RoomDetailDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomDetailDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\RoomDetailDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomDetailDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\RoomDetailDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T06:47:02.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RoomsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomsPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\RoomsPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomsPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\RoomsPage.xaml.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAD4vy8BAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:34:57.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\LoginWindow.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\LoginWindow.xaml",
+              "RelativeToolTip": "HotelManager\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-06T02:14:22.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GuestInputDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestInputDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestInputDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestInputDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestInputDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-07T08:08:11.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EditRoomDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\EditRoomDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\EditRoomDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\EditRoomDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\EditRoomDialog.xaml.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAiwGMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T06:45:59.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Invoice.cs",
+              "RelativeToolTip": "HotelManager\\Models\\Invoice.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:24:21.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "InvoiceItem.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\InvoiceItem.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\InvoiceItem.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\InvoiceItem.cs",
+              "RelativeToolTip": "HotelManager\\Models\\InvoiceItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:24:47.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ServicesPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ServicesPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\ServicesPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ServicesPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\ServicesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:31:24.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookRoomDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookRoomDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BookRoomDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookRoomDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BookRoomDialog.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T06:45:08.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GuestDetailDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestDetailDialog.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestDetailDialog.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestDetailDialog.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestDetailDialog.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:41:44.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ServicesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ServicesPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\ServicesPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\ServicesPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\ServicesPage.xaml.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAewBcBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:48:39.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SettingsPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\SettingsPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\SettingsPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\SettingsPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\SettingsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:32:09.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoomDetailDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomDetailDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\RoomDetailDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\RoomDetailDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\RoomDetailDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-06T06:46:46.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GuestsPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestsPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestsPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestsPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:31:13.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "StandardTextBox.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StandardTextBox.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\StandardTextBox.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\StandardTextBox.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\StandardTextBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T03:59:02.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\RoomType.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\RoomType.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\RoomType.cs",
+              "RelativeToolTip": "HotelManager\\Models\\RoomType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:22:43.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\Guest.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Guest.cs",
+              "RelativeToolTip": "HotelManager\\Models\\Guest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:23:02.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GuestsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestsPage.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\GuestsPage.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\GuestsPage.xaml.cs",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\GuestsPage.xaml.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAYwHwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:37:13.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\Service.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\Service.cs",
+              "RelativeToolTip": "HotelManager\\Models\\Service.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:09:26.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Home.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Home.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Home.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Home.xaml.cs",
+              "RelativeToolTip": "HotelManager\\Home.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T04:30:12.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "HotelManager\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "HotelManager\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAApwF0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:10:35.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\BookingService.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\BookingService.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\BookingService.cs",
+              "RelativeToolTip": "HotelManager\\Models\\BookingService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwBgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:24:04.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HotelSetting.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\HotelSetting.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Models\\HotelSetting.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Models\\HotelSetting.cs",
+              "RelativeToolTip": "HotelManager\\Models\\HotelSetting.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:25:05.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BookRoomDialog.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookRoomDialog.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\BookRoomDialog.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\BookRoomDialog.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\BookRoomDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-06T06:44:33.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "202505060425558_db.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Migrations\\202505060425558_db.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Migrations\\202505060425558_db.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Migrations\\202505060425558_db.cs",
+              "RelativeToolTip": "HotelManager\\Migrations\\202505060425558_db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T04:26:08.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "HotelManager\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T04:25:38.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Home.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Home.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\Home.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Home.xaml",
+              "RelativeToolTip": "HotelManager\\Home.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:29:57.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\AuthService.cs",
+              "RelativeToolTip": "HotelManager\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:11:10.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "HotelManager\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAewMwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:54:13.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\UserSession.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Services\\UserSession.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Services\\UserSession.cs",
+              "RelativeToolTip": "HotelManager\\Services\\UserSession.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:18:30.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "HotelDbContext.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Data\\HotelDbContext.cs",
+              "RelativeDocumentMoniker": "HotelManager\\Data\\HotelDbContext.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\Data\\HotelDbContext.cs",
+              "RelativeToolTip": "HotelManager\\Data\\HotelDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:54:23.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\C Sharp\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\C Sharp\\HotelManager\\HotelManager\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:47:12.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "202505060147366_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\202505060147366_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\C Sharp\\HotelManager\\HotelManager\\Migrations\\202505060147366_InitialCreate.cs",
+              "ToolTip": "C:\\Codethue\\C Sharp\\HotelManager\\HotelManager\\Migrations\\202505060147366_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\C Sharp\\HotelManager\\HotelManager\\Migrations\\202505060147366_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:47:49.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\packages.config",
+              "RelativeDocumentMoniker": "HotelManager\\packages.config",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\packages.config",
+              "RelativeToolTip": "HotelManager\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-06T01:17:53.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Users\\PC\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\PC\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\PC\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwCsAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T06:17:38.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\View\\UserControls\\DashboardPage.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\View\\UserControls\\DashboardPage.xaml",
+              "RelativeToolTip": "HotelManager\\View\\UserControls\\DashboardPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T04:29:01.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "avatar.jpg - Bitmap [1027x408, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\images\\avatar.jpg",
+              "RelativeDocumentMoniker": "HotelManager\\images\\avatar.jpg",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\images\\avatar.jpg - Bitmap [1027x408, 24 bit, JPG]",
+              "RelativeToolTip": "HotelManager\\images\\avatar.jpg - Bitmap [1027x408, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-04-25T01:34:27.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HotelManager\\MainWindow.xaml",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\MainWindow.xaml",
+              "RelativeToolTip": "HotelManager\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T01:21:09.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "logo1.png - PNG [598x598, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\images\\logo1.png",
+              "RelativeDocumentMoniker": "HotelManager\\images\\logo1.png",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\images\\logo1.png - PNG [598x598, 32 bit, PNG]",
+              "RelativeToolTip": "HotelManager\\images\\logo1.png - PNG [598x598, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-04-25T01:32:58.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HotelManager\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Codethue\\JAVA\\HotelManager (1)\\HotelManager (1)\\HotelManager\\HotelManager\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HotelManager\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T01:21:08.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
